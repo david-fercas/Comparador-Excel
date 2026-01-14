@@ -1,0 +1,5 @@
+{
+  "name": "Comparador_Excel",
+  "description": "Una herramienta profesional para comparar archivos Excel localmente, resaltando diferencias entre hojas de cálculo de forma instantánea.",
+  "requestFramePermissions": []
+}
